@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rishav Kumar | Full Stack Developer",
-  description: "Portfolio of Rishav Kumar, a Full Stack Developer specializing in Laravel, Next.js, and React.",
-  keywords: ["Rishav Kumar", "Full Stack Developer", "Next.js Portfolio", "React Developer", "Laravel Developer"],
+  title: "Rishav Kumar | Technical Founder & Lead Full-Stack Engineer",
+  description: "Portfolio of Rishav Kumar, Technical Founder & Lead Full-Stack Engineer specializing in Next.js, Laravel, and cloud architecture.",
+  keywords: ["Rishav Kumar", "Technical Founder", "Full-Stack Engineer", "Next.js Portfolio", "React Developer", "Laravel Developer"],
 };
 
 export default function RootLayout({

@@ -21,7 +21,7 @@ export function Footer() {
               RISHAV<span className="text-primary">.</span>
             </Link>
             <p className="text-sm text-foreground/50 mt-2">
-              Full Stack Architect & UI Designer.
+              Technical Founder & Lead Full-Stack Engineer.
             </p>
           </div>
           

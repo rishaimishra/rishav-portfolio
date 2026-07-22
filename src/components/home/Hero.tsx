@@ -27,7 +27,7 @@ export function Hero() {
           </h1>
           
           <p className="text-lg md:text-xl text-foreground/60 max-w-2xl mx-auto mb-10">
-            Hi, I&apos;m <span className="text-foreground font-semibold">Rishav Kumar</span>. A Full Stack Architect crafting high-performance, visually stunning web applications with Laravel, Next.js, and React.
+            Hi, I&apos;m <span className="text-foreground font-semibold">Rishav Kumar</span>, Technical Founder &amp; Lead Full-Stack Engineer building scalable SaaS &amp; AI products with Next.js, Laravel, and cloud architecture.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

@@ -51,7 +51,7 @@ export default function ContactPage() {
           <div className="space-y-6">
             <div className="flex items-center gap-4 text-foreground/70">
               <div className="p-3 rounded-xl glass text-primary"><Mail /></div>
-              <span>rishav@srvtechservices.com</span>
+              <span>rishav@srvtechnology.com</span>
             </div>
             <div className="flex items-center gap-4 text-foreground/70">
               <div className="p-3 rounded-xl glass text-primary"><MessageSquare /></div>

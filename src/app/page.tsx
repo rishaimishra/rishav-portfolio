@@ -5,8 +5,8 @@ import { ContactCTA } from "@/components/home/ContactCTA";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Rishav Kumar | Full Stack Developer & UI/UX Architect",
-  description: "Specializing in high-performance Next.js and Laravel applications.",
+  title: "Rishav Kumar | Technical Founder & Lead Full-Stack Engineer",
+  description: "Technical Founder & Lead Full-Stack Engineer building scalable SaaS and AI products with Next.js, Laravel, and cloud architecture.",
 };
 
 export default function Home() {

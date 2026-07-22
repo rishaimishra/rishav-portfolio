@@ -14,7 +14,7 @@ export default function AboutPage() {
           </h1>
           <div className="space-y-6 text-foreground/70 leading-relaxed text-lg">
             <p>
-              I am a Senior Full Stack Architect with over 8 years of experience building high-performance, scalable digital solutions. My expertise lies at the intersection of robust backend engineering with Laravel and Node.js, and cutting-edge frontend architecture using Next.js and React.
+              I am a Technical Founder &amp; Lead Full-Stack Engineer with over 8 years of experience building high-performance, scalable digital solutions. My expertise lies at the intersection of robust backend engineering with Laravel and Node.js, and cutting-edge frontend architecture using Next.js and React.
             </p>
             <p>
               Throughout my career at companies like SRV Technology and Ambrossia Infotech, I have specialized in architecting complex SaaS platforms, designing resilient database schemas, and integrating secure financial systems. I don&apos;t just write code; I build business-critical infrastructure that drives conversion and scales with growth.
@@ -46,10 +46,10 @@ export default function AboutPage() {
         <div className="space-y-8">
           {[
             {
-              role: 'Full Stack Developer',
+              role: 'Technical Founder & Lead Full-Stack Engineer',
               company: 'SRV Technology, Siliguri',
               period: 'Nov 2021 – Present',
-              description: 'Architecting and developing scalable full-stack applications using Next.js, React, and Laravel. Specialized in database management (MySQL/PostgreSQL) and optimizing cloud deployments on AWS to ensure high availability and performance.'
+              description: 'Architecting and leading development of scalable full-stack applications and AI-driven SaaS products using Next.js, React, and Laravel. Own cloud infrastructure and database strategy (MySQL/PostgreSQL) on AWS for high availability and performance.'
             },
             {
               role: 'Full Stack Developer',
