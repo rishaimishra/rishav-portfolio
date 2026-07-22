@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { prisma } from '@/lib/prisma'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://rishav.srvtechservices.com'
+  const baseUrl = 'https://rishav-portfolio.srvtechservices.com'
 
   let projectUrls: any[] = []
 
